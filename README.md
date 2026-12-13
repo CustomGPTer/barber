@@ -12,6 +12,28 @@
 
 Barber is a simple diary for a mobile barber. No menu to set up, a dad and his lads on one visit, regulars due a trim, the travel between visits worked out, the route planned and the miles counted for your tax return. Everything stays on your phone.
 
+### Simple by design
+
+- **No menus to build:** Set your usual cut's length and price once. A booking is a time, a price and any notes.
+- **Several heads, one visit:** Book a dad and his lads as one visit, each with their own cut.
+- **Out days and home days:** Set each day as out, at home, or both.
+
+### On the road
+
+- **Travel worked out:** The drive between visits is blocked out, with call-out fees added for you.
+- **The day's route:** In order, opened in Maps in one tap.
+- **Mileage:** Business miles at HMRC's simplified rates for your tax return.
+
+### Clients
+
+- **Due for a trim:** Regulars whose usual gap is up, ready for a text.
+- **Reminders from your own phone:** A text or WhatsApp message, worded your way.
+
+### Private by design
+
+- **Encrypted on your phone:** Locked with a PIN or fingerprint. The app cannot go online.
+- **Backup you control:** A password-locked backup file, and import from a spreadsheet or your contacts.
+
 ## Download the Barber APK
 
 - **Official download:** [torusapps.com/barber](https://torusapps.com/barber/), with the app's screens, release notes and privacy X-ray.
